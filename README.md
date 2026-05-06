@@ -1,4 +1,4 @@
-# powerbi-exercises
+
 # Power BI Exercises
 
 This repository contains exercises completed during my Power BI and Excel Power Tools training, including:
