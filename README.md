@@ -15,5 +15,5 @@ This repository contains exercises completed during my Power BI and Excel Power 
 - Designing clear and functional visualizations  
 - Understanding the full workflow from raw data to insights  
 
-## 📌 Purpose
+## Purpose
 This repository documents my learning progress and serves as a reference for future Power BI and data analytics projects.
